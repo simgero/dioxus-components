@@ -89,7 +89,7 @@ pub fn Questionnaire(
                                                         entry.clear();
                                                     }
                                                     entry.retain(|a| a != &value);
-                                                    if e.checked() {
+                                                    if !multiple || e.checked() {
                                                         entry.push(value.clone());
                                                     }
                                                 }
