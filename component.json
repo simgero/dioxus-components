@@ -60,6 +60,7 @@
     "preview/src/components/message",
     "preview/src/components/native_select",
     "preview/src/components/trace",
-    "preview/src/components/typography"
+    "preview/src/components/typography",
+    "preview/src/components/input_otp"
   ]
 }

@@ -227,5 +227,6 @@ examples!(
     native_select,
     trace,
     typography,
+    input_otp,
     virtual_list[random_heights],
 );
