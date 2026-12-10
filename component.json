@@ -58,6 +58,7 @@
     "preview/src/components/marker",
     "preview/src/components/bubble",
     "preview/src/components/message",
-    "preview/src/components/native_select"
+    "preview/src/components/native_select",
+    "preview/src/components/trace"
   ]
 }
