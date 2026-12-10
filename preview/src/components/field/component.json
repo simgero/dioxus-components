@@ -1,0 +1,19 @@
+{
+  "name": "field",
+  "description": "Associate form controls with labels, instructions and validation messages.",
+  "exclude": [
+    "variants",
+    "docs.md",
+    "component.json"
+  ],
+  "cargoDependencies": [
+    {
+      "name": "dioxus-primitives",
+      "git": "https://github.com/simgero/dioxus-components"
+    }
+  ],
+  "globalAssets": [
+    "../../../assets/dx-components-theme.css"
+  ],
+  "authors": []
+}

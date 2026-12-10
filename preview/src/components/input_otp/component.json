@@ -1,0 +1,19 @@
+{
+  "name": "input_otp",
+  "description": "Enter a numeric one-time password.",
+  "exclude": [
+    "variants",
+    "docs.md",
+    "component.json"
+  ],
+  "cargoDependencies": [
+    {
+      "name": "dioxus-primitives",
+      "git": "https://github.com/simgero/dioxus-components"
+    }
+  ],
+  "globalAssets": [
+    "../../../assets/dx-components-theme.css"
+  ],
+  "authors": []
+}

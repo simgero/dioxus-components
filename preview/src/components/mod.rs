@@ -34,11 +34,17 @@ impl ComponentCategory {
 
 pub fn category_of(name: &str) -> ComponentCategory {
     match name {
+        "field" | "input_group" | "input_otp" | "native_select" | "questionnaire"
+        | "button_group" => ComponentCategory::Forms,
+        "navigation_menu" | "carousel" => ComponentCategory::Navigation,
+        "drawer" | "command" => ComponentCategory::Overlays,
+        "alert" | "sonner" | "spinner" | "empty" => ComponentCategory::Feedback,
+        "trace" => ComponentCategory::Disclosure,
         "button" | "input" | "textarea" | "label" | "checkbox" | "switch" | "radio_group"
         | "toggle" | "toggle_group" | "select" | "slider" | "calendar" | "date_picker"
         | "color_picker" => ComponentCategory::Forms,
         "navbar" | "sidebar" | "tabs" | "pagination" | "menubar" | "toolbar" | "context_menu"
-        | "dropdown_menu" => ComponentCategory::Navigation,
+        | "dropdown_menu" | "breadcrumb" => ComponentCategory::Navigation,
         "dialog" | "alert_dialog" | "sheet" | "popover" | "tooltip" | "hover_card" => {
             ComponentCategory::Overlays
         }
@@ -175,6 +181,7 @@ examples!(
     aspect_ratio,
     avatar,
     badge,
+    breadcrumb[collapsed],
     button[size, icon],
     calendar[simple, internationalized, range, multi_month, unavailable_dates],
     card,
@@ -213,5 +220,33 @@ examples!(
     toggle_group,
     toolbar,
     tooltip,
+    alert,
+    kbd,
+    empty,
+    button_group,
+    table,
+    spinner,
+    field,
+    input_group,
+    marker,
+    bubble,
+    message,
+    native_select,
+    trace,
+    typography,
+    input_otp,
+    carousel,
+    direction,
+    chart,
+    command,
+    data_table,
+    code_block,
+    attachment,
+    resizable,
+    questionnaire,
+    drawer,
+    message_scroller,
+    navigation_menu,
+    sonner,
     virtual_list[random_heights],
 );

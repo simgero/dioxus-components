@@ -1,0 +1,19 @@
+{
+  "name": "input_group",
+  "description": "Combine a form control with adjacent actions or context.",
+  "exclude": [
+    "variants",
+    "docs.md",
+    "component.json"
+  ],
+  "cargoDependencies": [
+    {
+      "name": "dioxus-primitives",
+      "git": "https://github.com/simgero/dioxus-components"
+    }
+  ],
+  "globalAssets": [
+    "../../../assets/dx-components-theme.css"
+  ],
+  "authors": []
+}

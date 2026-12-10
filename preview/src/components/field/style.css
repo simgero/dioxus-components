@@ -1,0 +1,43 @@
+.dx-field-set {
+  display: grid;
+  padding: 0;
+  border: 0;
+  gap: 1rem;
+}
+
+.dx-field-legend {
+  font-weight: 600;
+}
+
+.dx-field-group {
+  display: grid;
+  gap: 1rem;
+}
+
+.dx-field {
+  display: grid;
+  gap: 0.375rem;
+}
+
+.dx-field-content {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.dx-field-title {
+  font-weight: 600;
+}
+
+.dx-field-description {
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+.dx-field-error {
+  margin: 0;
+  color: var(--primary-error-color);
+}
+
+.dx-field-separator {
+  border-top: 1px solid var(--primary-color-6);
+}

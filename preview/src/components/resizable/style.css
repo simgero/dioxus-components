@@ -1,0 +1,13 @@
+.dx-resizable {
+  display: grid;
+  width: 100%;
+  min-width: 0;
+  align-items: stretch;
+}
+
+.dx-resizable [data-slot="resizable-handle"] {
+  min-height: 3rem;
+  background: var(--primary-color-6);
+  cursor: col-resize;
+  touch-action: none;
+}

@@ -1,0 +1,11 @@
+.dx-chart {
+  display: grid;
+  margin: 0;
+  gap: 0.5rem;
+}
+
+.dx-chart-bar {
+  height: 0.5rem;
+  border-radius: 0.25rem;
+  background: currentcolor;
+}

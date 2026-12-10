@@ -1,0 +1,38 @@
+.dx-attachment-group {
+  display: grid;
+  padding: 0;
+  gap: 0.5rem;
+  list-style: none;
+}
+
+.dx-attachment {
+  display: flex;
+  align-items: center;
+  padding: 0.5rem;
+  border: 1px solid var(--primary-color-6);
+  border-radius: 0.5rem;
+  gap: 0.5rem;
+}
+
+.dx-attachment-media {
+  flex-shrink: 0;
+}
+
+.dx-attachment-content {
+  min-width: 0;
+  flex: 1;
+}
+
+.dx-attachment-title {
+  font-weight: 600;
+}
+
+.dx-attachment-description {
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+.dx-attachment-actions {
+  display: inline-flex;
+  gap: 0.25rem;
+}

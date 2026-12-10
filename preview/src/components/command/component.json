@@ -1,0 +1,19 @@
+{
+  "name": "command",
+  "description": "Filter commands and activate a match by keyboard or pointer.",
+  "exclude": [
+    "variants",
+    "docs.md",
+    "component.json"
+  ],
+  "cargoDependencies": [
+    {
+      "name": "dioxus-primitives",
+      "git": "https://github.com/simgero/dioxus-components"
+    }
+  ],
+  "globalAssets": [
+    "../../../assets/dx-components-theme.css"
+  ],
+  "authors": []
+}

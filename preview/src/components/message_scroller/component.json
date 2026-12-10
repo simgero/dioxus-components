@@ -1,0 +1,19 @@
+{
+  "name": "message_scroller",
+  "description": "Follow new messages while preserving the reading position in a transcript.",
+  "exclude": [
+    "variants",
+    "docs.md",
+    "component.json"
+  ],
+  "cargoDependencies": [
+    {
+      "name": "dioxus-primitives",
+      "git": "https://github.com/simgero/dioxus-components"
+    }
+  ],
+  "globalAssets": [
+    "../../../assets/dx-components-theme.css"
+  ],
+  "authors": []
+}

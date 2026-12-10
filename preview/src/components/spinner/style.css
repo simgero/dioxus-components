@@ -1,0 +1,23 @@
+.dx-spinner {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.dx-spinner::before {
+  width: 1em;
+  height: 1em;
+  border: 2px solid currentcolor;
+  border-radius: 50%;
+  animation: dx-spinner-rotate 0.8s linear infinite;
+  border-inline-end-color: transparent;
+  content: "";
+}
+
+@keyframes dx-spinner-rotate {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dx-spinner::before { animation: none; }
+}

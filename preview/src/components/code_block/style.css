@@ -1,0 +1,6 @@
+.dx-code-block {
+  overflow: auto;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  background: var(--primary-color-5);
+}

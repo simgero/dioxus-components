@@ -1,0 +1,10 @@
+.dx-message-scroller {
+  position: relative;
+  width: 100%;
+}
+
+.dx-message-scroller [data-slot="message-scroller-view"] {
+  overflow: auto;
+  max-height: 24rem;
+  overscroll-behavior: contain;
+}
