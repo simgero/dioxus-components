@@ -217,5 +217,6 @@ examples!(
     kbd,
     empty,
     button_group,
+    table,
     virtual_list[random_heights],
 );
