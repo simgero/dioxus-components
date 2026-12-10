@@ -223,5 +223,6 @@ examples!(
     input_group,
     marker,
     bubble,
+    message,
     virtual_list[random_heights],
 );
