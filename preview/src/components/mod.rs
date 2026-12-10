@@ -34,7 +34,8 @@ impl ComponentCategory {
 
 pub fn category_of(name: &str) -> ComponentCategory {
     match name {
-        "field" | "input_group" | "input_otp" | "native_select" | "questionnaire" | "button_group" => ComponentCategory::Forms,
+        "field" | "input_group" | "input_otp" | "native_select" | "questionnaire"
+        | "button_group" => ComponentCategory::Forms,
         "navigation_menu" | "carousel" => ComponentCategory::Navigation,
         "drawer" | "command" => ComponentCategory::Overlays,
         "alert" | "sonner" | "spinner" | "empty" => ComponentCategory::Feedback,
