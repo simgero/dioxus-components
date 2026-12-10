@@ -1,8 +1,8 @@
 .dx-field-set {
   display: grid;
-  gap: 1rem;
-  border: 0;
   padding: 0;
+  border: 0;
+  gap: 1rem;
 }
 
 .dx-field-legend {

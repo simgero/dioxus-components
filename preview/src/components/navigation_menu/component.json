@@ -1,5 +1,5 @@
 {
-  "name": "navigation-menu",
+  "name": "navigation_menu",
   "description": "Navigate grouped links using the existing Dioxus navigation primitives.",
   "exclude": [
     "variants",
@@ -17,5 +17,6 @@
   ],
   "componentDependencies": [
     "navbar"
-  ]
+  ],
+  "authors": []
 }

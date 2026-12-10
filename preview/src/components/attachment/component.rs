@@ -9,9 +9,13 @@ pub fn AttachmentGroup(
     #[props(extends=GlobalAttributes)] attributes: Vec<Attribute>,
     children: Element,
 ) -> Element {
-    let base = attributes!(ul { class: Styles::dx_attachment_group,  });
+    let base = attributes!(ul {
+        class: Styles::dx_attachment_group,
+    });
     let merged = merge_attributes(vec![base, attributes]);
-    rsx! { ul { ..merged, {children} } }
+    rsx! {
+        ul { ..merged,{children} }
+    }
 }
 
 #[component]
@@ -19,9 +23,13 @@ pub fn Attachment(
     #[props(extends=GlobalAttributes)] attributes: Vec<Attribute>,
     children: Element,
 ) -> Element {
-    let base = attributes!(li { class: Styles::dx_attachment,  });
+    let base = attributes!(li {
+        class: Styles::dx_attachment,
+    });
     let merged = merge_attributes(vec![base, attributes]);
-    rsx! { li { ..merged, {children} } }
+    rsx! {
+        li { ..merged,{children} }
+    }
 }
 
 #[component]
@@ -29,9 +37,13 @@ pub fn AttachmentMedia(
     #[props(extends=GlobalAttributes)] attributes: Vec<Attribute>,
     children: Element,
 ) -> Element {
-    let base = attributes!(div { class: Styles::dx_attachment_media,  });
+    let base = attributes!(div {
+        class: Styles::dx_attachment_media,
+    });
     let merged = merge_attributes(vec![base, attributes]);
-    rsx! { div { ..merged, {children} } }
+    rsx! {
+        div { ..merged,{children} }
+    }
 }
 
 #[component]
@@ -39,9 +51,13 @@ pub fn AttachmentContent(
     #[props(extends=GlobalAttributes)] attributes: Vec<Attribute>,
     children: Element,
 ) -> Element {
-    let base = attributes!(div { class: Styles::dx_attachment_content,  });
+    let base = attributes!(div {
+        class: Styles::dx_attachment_content,
+    });
     let merged = merge_attributes(vec![base, attributes]);
-    rsx! { div { ..merged, {children} } }
+    rsx! {
+        div { ..merged,{children} }
+    }
 }
 
 #[component]
@@ -49,9 +65,13 @@ pub fn AttachmentTitle(
     #[props(extends=GlobalAttributes)] attributes: Vec<Attribute>,
     children: Element,
 ) -> Element {
-    let base = attributes!(strong { class: Styles::dx_attachment_title,  });
+    let base = attributes!(strong {
+        class: Styles::dx_attachment_title,
+    });
     let merged = merge_attributes(vec![base, attributes]);
-    rsx! { strong { ..merged, {children} } }
+    rsx! {
+        strong { ..merged,{children} }
+    }
 }
 
 #[component]
@@ -59,9 +79,13 @@ pub fn AttachmentDescription(
     #[props(extends=GlobalAttributes)] attributes: Vec<Attribute>,
     children: Element,
 ) -> Element {
-    let base = attributes!(p { class: Styles::dx_attachment_description,  });
+    let base = attributes!(p {
+        class: Styles::dx_attachment_description,
+    });
     let merged = merge_attributes(vec![base, attributes]);
-    rsx! { p { ..merged, {children} } }
+    rsx! {
+        p { ..merged,{children} }
+    }
 }
 
 #[component]
@@ -69,7 +93,11 @@ pub fn AttachmentActions(
     #[props(extends=GlobalAttributes)] attributes: Vec<Attribute>,
     children: Element,
 ) -> Element {
-    let base = attributes!(div { class: Styles::dx_attachment_actions,  });
+    let base = attributes!(div {
+        class: Styles::dx_attachment_actions,
+    });
     let merged = merge_attributes(vec![base, attributes]);
-    rsx! { div { ..merged, {children} } }
+    rsx! {
+        div { ..merged,{children} }
+    }
 }

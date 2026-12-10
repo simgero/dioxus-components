@@ -1,5 +1,5 @@
 {
-  "name": "code-block",
+  "name": "code_block",
   "description": "Display source code with an optional filename and copy action.",
   "exclude": [
     "variants",
@@ -9,10 +9,11 @@
   "cargoDependencies": [
     {
       "name": "dioxus-primitives",
-      "git": "https://github.com/DioxusLabs/components"
+      "git": "https://github.com/simgero/dioxus-components"
     }
   ],
   "globalAssets": [
     "../../../assets/dx-components-theme.css"
-  ]
+  ],
+  "authors": []
 }

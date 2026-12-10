@@ -1,7 +1,16 @@
 Display an important message inline.
 
 ```rust
-rsx! {
-        Alert { AlertTitle { "Storage almost full" } AlertDescription { "Archive unused files to free space." } }
+use crate::components::alert::*;
+use dioxus::prelude::*;
+
+#[component]
+pub fn Demo() -> Element {
+    rsx! {
+        Alert {
+            AlertTitle { "Storage almost full" }
+            AlertDescription { "Archive unused files to free space." }
+        }
+    }
 }
 ```

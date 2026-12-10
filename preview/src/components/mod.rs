@@ -34,6 +34,11 @@ impl ComponentCategory {
 
 pub fn category_of(name: &str) -> ComponentCategory {
     match name {
+        "field" | "input_group" | "input_otp" | "native_select" | "questionnaire" | "button_group" => ComponentCategory::Forms,
+        "navigation_menu" | "carousel" => ComponentCategory::Navigation,
+        "drawer" | "command" => ComponentCategory::Overlays,
+        "alert" | "sonner" | "spinner" | "empty" => ComponentCategory::Feedback,
+        "trace" => ComponentCategory::Disclosure,
         "button" | "input" | "textarea" | "label" | "checkbox" | "switch" | "radio_group"
         | "toggle" | "toggle_group" | "select" | "slider" | "calendar" | "date_picker"
         | "color_picker" => ComponentCategory::Forms,

@@ -1,5 +1,5 @@
 {
-  "name": "button-group",
+  "name": "button_group",
   "description": "Group related actions under an accessible name.",
   "exclude": [
     "variants",
@@ -14,5 +14,6 @@
   ],
   "globalAssets": [
     "../../../assets/dx-components-theme.css"
-  ]
+  ],
+  "authors": []
 }

@@ -1,9 +1,9 @@
 .dx-alert {
   display: grid;
-  gap: 0.25rem;
   padding: 1rem;
   border: 1px solid var(--primary-color-6);
   border-radius: 0.5rem;
+  gap: 0.25rem;
 }
 
 .dx-alert-title {

@@ -56,6 +56,15 @@ pub mod toolbar;
 pub mod tooltip;
 pub(crate) mod r#virtual;
 pub mod virtual_list;
+pub mod carousel;
+pub mod code_block;
+pub mod command;
+pub mod data_table;
+pub mod direction;
+pub mod input_otp;
+pub mod message_scroller;
+pub mod questionnaire;
+pub mod resizable;
 
 pub(crate) const FOCUS_TRAP_JS: Asset = asset!("/src/js/focus-trap.js");
 

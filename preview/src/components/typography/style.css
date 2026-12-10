@@ -23,8 +23,8 @@
 
 .dx-typography-blockquote {
   border-inline-start: 2px solid var(--primary-color-6);
-  padding-inline-start: 1rem;
   font-style: italic;
+  padding-inline-start: 1rem;
 }
 
 .dx-typography-list {
@@ -33,9 +33,9 @@
 }
 
 .dx-typography-inline-code {
+  padding: 0.125rem 0.25rem;
   border-radius: 0.25rem;
   background: var(--primary-color-5);
-  padding: 0.125rem 0.25rem;
 }
 
 .dx-typography-lead {
@@ -52,6 +52,6 @@
 }
 
 .dx-typography-muted {
-  font-size: 0.875rem;
   color: var(--secondary-color-4);
+  font-size: 0.875rem;
 }

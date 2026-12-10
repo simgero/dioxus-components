@@ -1,7 +1,13 @@
 Announce a pending operation.
 
 ```rust
-rsx! {
+use crate::components::spinner::*;
+use dioxus::prelude::*;
+
+#[component]
+pub fn Demo() -> Element {
+    rsx! {
         Spinner { "Loading invoices" }
+    }
 }
 ```

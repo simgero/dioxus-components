@@ -1,5 +1,5 @@
 {
-  "name": "native-select",
+  "name": "native_select",
   "description": "Choose an option using the native platform picker.",
   "exclude": [
     "variants",
@@ -14,5 +14,6 @@
   ],
   "globalAssets": [
     "../../../assets/dx-components-theme.css"
-  ]
+  ],
+  "authors": []
 }

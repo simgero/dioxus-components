@@ -1,5 +1,5 @@
 {
-  "name": "input-group",
+  "name": "input_group",
   "description": "Combine a form control with adjacent actions or context.",
   "exclude": [
     "variants",
@@ -14,5 +14,6 @@
   ],
   "globalAssets": [
     "../../../assets/dx-components-theme.css"
-  ]
+  ],
+  "authors": []
 }

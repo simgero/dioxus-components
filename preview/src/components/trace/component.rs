@@ -9,9 +9,13 @@ pub fn Trace(
     #[props(extends=GlobalAttributes)] attributes: Vec<Attribute>,
     children: Element,
 ) -> Element {
-    let base = attributes!(ol { class: Styles::dx_trace,  });
+    let base = attributes!(ol {
+        class: Styles::dx_trace,
+    });
     let merged = merge_attributes(vec![base, attributes]);
-    rsx! { ol { ..merged, {children} } }
+    rsx! {
+        ol { ..merged,{children} }
+    }
 }
 
 #[component]
@@ -19,9 +23,13 @@ pub fn TraceItem(
     #[props(extends=GlobalAttributes)] attributes: Vec<Attribute>,
     children: Element,
 ) -> Element {
-    let base = attributes!(li { class: Styles::dx_trace_item,  });
+    let base = attributes!(li {
+        class: Styles::dx_trace_item,
+    });
     let merged = merge_attributes(vec![base, attributes]);
-    rsx! { li { ..merged, {children} } }
+    rsx! {
+        li { ..merged,{children} }
+    }
 }
 
 #[component]
@@ -29,9 +37,13 @@ pub fn TraceDetails(
     #[props(extends=GlobalAttributes)] attributes: Vec<Attribute>,
     children: Element,
 ) -> Element {
-    let base = attributes!(details { class: Styles::dx_trace_details,  });
+    let base = attributes!(details {
+        class: Styles::dx_trace_details,
+    });
     let merged = merge_attributes(vec![base, attributes]);
-    rsx! { details { ..merged, {children} } }
+    rsx! {
+        details { ..merged,{children} }
+    }
 }
 
 #[component]
@@ -39,9 +51,13 @@ pub fn TraceSummary(
     #[props(extends=GlobalAttributes)] attributes: Vec<Attribute>,
     children: Element,
 ) -> Element {
-    let base = attributes!(summary { class: Styles::dx_trace_summary,  });
+    let base = attributes!(summary {
+        class: Styles::dx_trace_summary,
+    });
     let merged = merge_attributes(vec![base, attributes]);
-    rsx! { summary { ..merged, {children} } }
+    rsx! {
+        summary { ..merged,{children} }
+    }
 }
 
 #[component]
@@ -49,7 +65,11 @@ pub fn TraceContent(
     #[props(extends=GlobalAttributes)] attributes: Vec<Attribute>,
     children: Element,
 ) -> Element {
-    let base = attributes!(div { class: Styles::dx_trace_content,  });
+    let base = attributes!(div {
+        class: Styles::dx_trace_content,
+    });
     let merged = merge_attributes(vec![base, attributes]);
-    rsx! { div { ..merged, {children} } }
+    rsx! {
+        div { ..merged,{children} }
+    }
 }

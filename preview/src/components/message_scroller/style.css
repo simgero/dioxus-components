@@ -3,8 +3,8 @@
   width: 100%;
 }
 
-.dx-message-scroller-view {
-  max-height: 24rem;
+.dx-message-scroller [data-slot="message-scroller-view"] {
   overflow: auto;
+  max-height: 24rem;
   overscroll-behavior: contain;
 }

@@ -9,9 +9,13 @@ pub fn MessageGroup(
     #[props(extends=GlobalAttributes)] attributes: Vec<Attribute>,
     children: Element,
 ) -> Element {
-    let base = attributes!(div { class: Styles::dx_message_group,  });
+    let base = attributes!(div {
+        class: Styles::dx_message_group,
+    });
     let merged = merge_attributes(vec![base, attributes]);
-    rsx! { div { ..merged, {children} } }
+    rsx! {
+        div { ..merged,{children} }
+    }
 }
 
 #[component]
@@ -19,9 +23,13 @@ pub fn Message(
     #[props(extends=GlobalAttributes)] attributes: Vec<Attribute>,
     children: Element,
 ) -> Element {
-    let base = attributes!(article { class: Styles::dx_message,  });
+    let base = attributes!(article {
+        class: Styles::dx_message,
+    });
     let merged = merge_attributes(vec![base, attributes]);
-    rsx! { article { ..merged, {children} } }
+    rsx! {
+        article { ..merged,{children} }
+    }
 }
 
 #[component]
@@ -29,9 +37,13 @@ pub fn MessageAvatar(
     #[props(extends=GlobalAttributes)] attributes: Vec<Attribute>,
     children: Element,
 ) -> Element {
-    let base = attributes!(div { class: Styles::dx_message_avatar,  });
+    let base = attributes!(div {
+        class: Styles::dx_message_avatar,
+    });
     let merged = merge_attributes(vec![base, attributes]);
-    rsx! { div { ..merged, {children} } }
+    rsx! {
+        div { ..merged,{children} }
+    }
 }
 
 #[component]
@@ -39,9 +51,13 @@ pub fn MessageContent(
     #[props(extends=GlobalAttributes)] attributes: Vec<Attribute>,
     children: Element,
 ) -> Element {
-    let base = attributes!(div { class: Styles::dx_message_content,  });
+    let base = attributes!(div {
+        class: Styles::dx_message_content,
+    });
     let merged = merge_attributes(vec![base, attributes]);
-    rsx! { div { ..merged, {children} } }
+    rsx! {
+        div { ..merged,{children} }
+    }
 }
 
 #[component]
@@ -49,9 +65,13 @@ pub fn MessageHeader(
     #[props(extends=GlobalAttributes)] attributes: Vec<Attribute>,
     children: Element,
 ) -> Element {
-    let base = attributes!(header { class: Styles::dx_message_header,  });
+    let base = attributes!(header {
+        class: Styles::dx_message_header,
+    });
     let merged = merge_attributes(vec![base, attributes]);
-    rsx! { header { ..merged, {children} } }
+    rsx! {
+        header { ..merged,{children} }
+    }
 }
 
 #[component]
@@ -59,7 +79,11 @@ pub fn MessageFooter(
     #[props(extends=GlobalAttributes)] attributes: Vec<Attribute>,
     children: Element,
 ) -> Element {
-    let base = attributes!(footer { class: Styles::dx_message_footer,  });
+    let base = attributes!(footer {
+        class: Styles::dx_message_footer,
+    });
     let merged = merge_attributes(vec![base, attributes]);
-    rsx! { footer { ..merged, {children} } }
+    rsx! {
+        footer { ..merged,{children} }
+    }
 }

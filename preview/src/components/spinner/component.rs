@@ -9,7 +9,12 @@ pub fn Spinner(
     #[props(extends=GlobalAttributes)] attributes: Vec<Attribute>,
     children: Element,
 ) -> Element {
-    let base = attributes!(span { class: Styles::dx_spinner, role: "status", });
+    let base = attributes!(span {
+        class: Styles::dx_spinner,
+        role: "status",
+    });
     let merged = merge_attributes(vec![base, attributes]);
-    rsx! { span { ..merged, {children} } }
+    rsx! {
+        span { ..merged,{children} }
+    }
 }

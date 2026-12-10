@@ -30,6 +30,6 @@
 }
 
 .dx-table-caption {
-  caption-side: bottom;
   padding: 0.5rem;
+  caption-side: bottom;
 }
