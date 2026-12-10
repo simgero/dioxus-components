@@ -239,5 +239,6 @@ examples!(
     questionnaire,
     drawer,
     message_scroller,
+    navigation_menu,
     virtual_list[random_heights],
 );

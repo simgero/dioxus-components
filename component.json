@@ -72,6 +72,7 @@
     "preview/src/components/resizable",
     "preview/src/components/questionnaire",
     "preview/src/components/drawer",
-    "preview/src/components/message_scroller"
+    "preview/src/components/message_scroller",
+    "preview/src/components/navigation_menu"
   ]
 }
