@@ -8,8 +8,8 @@
 }
 
 .dx-native-select-option {
-  color: CanvasText;
-  background: Canvas;
+  background: canvas;
+  color: canvastext;
 }
 
 .dx-native-select-opt-group {
