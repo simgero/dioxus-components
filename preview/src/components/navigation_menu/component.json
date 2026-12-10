@@ -14,5 +14,8 @@
   ],
   "globalAssets": [
     "../../../assets/dx-components-theme.css"
+  ],
+  "componentDependencies": [
+    "navbar"
   ]
 }

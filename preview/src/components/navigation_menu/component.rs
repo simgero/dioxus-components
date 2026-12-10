@@ -1,15 +1,1 @@
-use dioxus::prelude::*;
-use dioxus_primitives::{dioxus_attributes::attributes, merge_attributes};
-
-#[css_module("/src/components/navigation_menu/style.css")]
-struct Styles;
-
-#[component]
-pub fn Root(
-    #[props(extends=GlobalAttributes)] attributes: Vec<Attribute>,
-    children: Element,
-) -> Element {
-    let base = attributes!(div { class: Styles::dx_root,  });
-    let merged = merge_attributes(vec![base, attributes]);
-    rsx! { div { ..merged, {children} } }
-}
+pub use super::super::navbar::{Navbar as NavigationMenu, NavbarNav as NavigationMenuItem, NavbarContent as NavigationMenuContent, NavbarItem as NavigationMenuLink, NavbarTrigger as NavigationMenuTrigger};
