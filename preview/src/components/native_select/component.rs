@@ -6,16 +6,19 @@ struct Styles;
 
 #[component]
 pub fn NativeSelect(
+    onchange: Option<EventHandler<FormEvent>>,
+    #[props(extends=select)]
     #[props(extends=GlobalAttributes)] attributes: Vec<Attribute>,
     children: Element,
 ) -> Element {
     let base = attributes!(select { class: Styles::dx_native_select,  });
     let merged = merge_attributes(vec![base, attributes]);
-    rsx! { select { ..merged, {children} } }
+    rsx! { select { onchange: move |event| { if let Some(handler) = onchange { handler.call(event); } }, ..merged, {children} } }
 }
 
 #[component]
 pub fn NativeSelectOption(
+    #[props(extends=option)]
     #[props(extends=GlobalAttributes)] attributes: Vec<Attribute>,
     children: Element,
 ) -> Element {
@@ -26,6 +29,7 @@ pub fn NativeSelectOption(
 
 #[component]
 pub fn NativeSelectOptGroup(
+    #[props(extends=optgroup)]
     #[props(extends=GlobalAttributes)] attributes: Vec<Attribute>,
     children: Element,
 ) -> Element {
