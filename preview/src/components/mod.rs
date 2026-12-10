@@ -222,5 +222,6 @@ examples!(
     field,
     input_group,
     marker,
+    bubble,
     virtual_list[random_heights],
 );

@@ -55,6 +55,7 @@
     "preview/src/components/spinner",
     "preview/src/components/field",
     "preview/src/components/input_group",
-    "preview/src/components/marker"
+    "preview/src/components/marker",
+    "preview/src/components/bubble"
   ]
 }

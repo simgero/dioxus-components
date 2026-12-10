@@ -1,0 +1,21 @@
+.dx-bubble-group {
+  display: grid;
+  justify-items: start;
+  gap: 0.25rem;
+}
+
+.dx-bubble {
+  max-width: 36rem;
+  border-radius: 1rem;
+  background: var(--primary-color-5);
+  padding: 0.5rem 0.875rem;
+}
+
+.dx-bubble-content {
+  overflow-wrap: anywhere;
+}
+
+.dx-bubble-reactions {
+  display: flex;
+  gap: 0.25rem;
+}
