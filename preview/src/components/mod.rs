@@ -228,5 +228,6 @@ examples!(
     trace,
     typography,
     input_otp,
+    carousel,
     virtual_list[random_heights],
 );

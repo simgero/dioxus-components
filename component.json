@@ -61,6 +61,7 @@
     "preview/src/components/native_select",
     "preview/src/components/trace",
     "preview/src/components/typography",
-    "preview/src/components/input_otp"
+    "preview/src/components/input_otp",
+    "preview/src/components/carousel"
   ]
 }
