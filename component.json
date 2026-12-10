@@ -69,6 +69,7 @@
     "preview/src/components/data_table",
     "preview/src/components/code_block",
     "preview/src/components/attachment",
-    "preview/src/components/resizable"
+    "preview/src/components/resizable",
+    "preview/src/components/questionnaire"
   ]
 }

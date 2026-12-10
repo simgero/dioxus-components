@@ -236,5 +236,6 @@ examples!(
     code_block,
     attachment,
     resizable,
+    questionnaire,
     virtual_list[random_heights],
 );
