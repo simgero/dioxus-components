@@ -226,5 +226,6 @@ examples!(
     message,
     native_select,
     trace,
+    typography,
     virtual_list[random_heights],
 );
