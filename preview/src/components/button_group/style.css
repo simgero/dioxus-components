@@ -1,0 +1,16 @@
+.dx-button-group {
+  display: inline-flex;
+  align-items: stretch;
+  gap: 1px;
+}
+
+.dx-button-group-text {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 0.5rem;
+}
+
+.dx-button-group-separator {
+  width: 1px;
+  background: var(--primary-color-6);
+}

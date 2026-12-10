@@ -216,5 +216,6 @@ examples!(
     alert,
     kbd,
     empty,
+    button_group,
     virtual_list[random_heights],
 );
