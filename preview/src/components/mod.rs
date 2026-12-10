@@ -232,5 +232,6 @@ examples!(
     direction,
     chart,
     command,
+    data_table,
     virtual_list[random_heights],
 );

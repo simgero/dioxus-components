@@ -1,0 +1,5 @@
+.dx-data-table {
+  display: grid;
+  gap: 0.75rem;
+  overflow-x: auto;
+}

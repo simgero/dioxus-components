@@ -65,6 +65,7 @@
     "preview/src/components/carousel",
     "preview/src/components/direction",
     "preview/src/components/chart",
-    "preview/src/components/command"
+    "preview/src/components/command",
+    "preview/src/components/data_table"
   ]
 }
