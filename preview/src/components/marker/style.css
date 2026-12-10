@@ -1,0 +1,14 @@
+.dx-marker {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.dx-marker-icon {
+  flex-shrink: 0;
+}
+
+.dx-marker-content {
+  overflow-wrap: anywhere;
+}

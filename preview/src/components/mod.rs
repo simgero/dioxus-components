@@ -221,5 +221,6 @@ examples!(
     spinner,
     field,
     input_group,
+    marker,
     virtual_list[random_heights],
 );
