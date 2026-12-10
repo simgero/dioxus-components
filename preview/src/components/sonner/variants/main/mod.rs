@@ -4,7 +4,8 @@ use dioxus::prelude::*;
 #[component]
 pub fn Demo() -> Element {
     rsx! {
-        Toaster { Notify {} }
+        span { id: "draft-notifications-label", hidden: true, "Draft notifications" }
+        Toaster { aria_labelledby: "draft-notifications-label", Notify {} }
     }
 }
 
