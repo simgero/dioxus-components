@@ -231,5 +231,6 @@ examples!(
     carousel,
     direction,
     chart,
+    command,
     virtual_list[random_heights],
 );

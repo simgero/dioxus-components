@@ -64,6 +64,7 @@
     "preview/src/components/input_otp",
     "preview/src/components/carousel",
     "preview/src/components/direction",
-    "preview/src/components/chart"
+    "preview/src/components/chart",
+    "preview/src/components/command"
   ]
 }

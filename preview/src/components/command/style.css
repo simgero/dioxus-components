@@ -1,0 +1,7 @@
+.dx-command {
+  display: grid;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--primary-color-6);
+}
