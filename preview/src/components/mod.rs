@@ -224,5 +224,6 @@ examples!(
     marker,
     bubble,
     message,
+    native_select,
     virtual_list[random_heights],
 );

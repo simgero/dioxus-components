@@ -57,6 +57,7 @@
     "preview/src/components/input_group",
     "preview/src/components/marker",
     "preview/src/components/bubble",
-    "preview/src/components/message"
+    "preview/src/components/message",
+    "preview/src/components/native_select"
   ]
 }

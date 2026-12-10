@@ -1,0 +1,17 @@
+.dx-native-select {
+  padding: 0.5rem;
+  border: 1px solid var(--primary-color-6);
+  border-radius: 0.375rem;
+  background: var(--primary-color);
+  color: inherit;
+  font: inherit;
+}
+
+.dx-native-select-option {
+  color: CanvasText;
+  background: Canvas;
+}
+
+.dx-native-select-opt-group {
+  font-weight: 600;
+}
