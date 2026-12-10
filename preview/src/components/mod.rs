@@ -234,5 +234,6 @@ examples!(
     command,
     data_table,
     code_block,
+    attachment,
     virtual_list[random_heights],
 );
