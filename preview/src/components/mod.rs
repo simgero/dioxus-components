@@ -230,5 +230,6 @@ examples!(
     input_otp,
     carousel,
     direction,
+    chart,
     virtual_list[random_heights],
 );
