@@ -235,5 +235,6 @@ examples!(
     data_table,
     code_block,
     attachment,
+    resizable,
     virtual_list[random_heights],
 );
