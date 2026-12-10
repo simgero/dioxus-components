@@ -1,11 +1,11 @@
 .dx-resizable {
   display: grid;
-  min-width: 0;
   width: 100%;
+  min-width: 0;
   align-items: stretch;
 }
 
-.dx-resizable-handle {
+.dx-resizable [data-slot="resizable-handle"] {
   min-height: 3rem;
   background: var(--primary-color-6);
   cursor: col-resize;
