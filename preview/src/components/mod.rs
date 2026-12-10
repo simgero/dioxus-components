@@ -229,5 +229,6 @@ examples!(
     typography,
     input_otp,
     carousel,
+    direction,
     virtual_list[random_heights],
 );
