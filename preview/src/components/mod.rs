@@ -215,5 +215,6 @@ examples!(
     tooltip,
     alert,
     kbd,
+    empty,
     virtual_list[random_heights],
 );

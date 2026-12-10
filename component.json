@@ -48,6 +48,7 @@
     "preview/src/components/item",
     "preview/src/components/tag_group",
     "preview/src/components/alert",
-    "preview/src/components/kbd"
+    "preview/src/components/kbd",
+    "preview/src/components/empty"
   ]
 }
