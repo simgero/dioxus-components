@@ -237,5 +237,6 @@ examples!(
     attachment,
     resizable,
     questionnaire,
+    drawer,
     virtual_list[random_heights],
 );
