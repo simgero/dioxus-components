@@ -1,5 +1,5 @@
-use dioxus::prelude::*;
 use super::super::component::*;
+use dioxus::prelude::*;
 
 #[component]
 pub fn Demo() -> Element {
@@ -11,5 +11,13 @@ pub fn Demo() -> Element {
 #[component]
 fn Notify() -> Element {
     let toaster = use_toast();
-    rsx! { button { r#type: "button", onclick: move |_| { toaster.success("Draft saved".to_string(), ToastOptions::new()); }, "Save draft" } }
+    rsx! {
+        button {
+            r#type: "button",
+            onclick: move |_| {
+                toaster.success("Draft saved".to_string(), ToastOptions::new());
+            },
+            "Save draft"
+        }
+    }
 }
