@@ -240,5 +240,6 @@ examples!(
     drawer,
     message_scroller,
     navigation_menu,
+    sonner,
     virtual_list[random_heights],
 );
