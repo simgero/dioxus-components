@@ -233,5 +233,6 @@ examples!(
     chart,
     command,
     data_table,
+    code_block,
     virtual_list[random_heights],
 );
