@@ -47,6 +47,7 @@
     "preview/src/components/combobox",
     "preview/src/components/item",
     "preview/src/components/tag_group",
-    "preview/src/components/alert"
+    "preview/src/components/alert",
+    "preview/src/components/kbd"
   ]
 }
