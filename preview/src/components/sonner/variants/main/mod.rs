@@ -7,3 +7,9 @@ pub fn Demo() -> Element {
         Toaster { Notify {} }
     }
 }
+
+#[component]
+fn Notify() -> Element {
+    let toaster = use_toast();
+    rsx! { button { r#type: "button", onclick: move |_| { toaster.success("Draft saved".to_string(), ToastOptions::new()); }, "Save draft" } }
+}
