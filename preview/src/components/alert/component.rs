@@ -9,9 +9,14 @@ pub fn Alert(
     #[props(extends=GlobalAttributes)] attributes: Vec<Attribute>,
     children: Element,
 ) -> Element {
-    let base = attributes!(div { class: Styles::dx_alert, role: "alert", });
+    let base = attributes!(div {
+        class: Styles::dx_alert,
+        role: "alert",
+    });
     let merged = merge_attributes(vec![base, attributes]);
-    rsx! { div { ..merged, {children} } }
+    rsx! {
+        div { ..merged,{children} }
+    }
 }
 
 #[component]
@@ -19,9 +24,13 @@ pub fn AlertTitle(
     #[props(extends=GlobalAttributes)] attributes: Vec<Attribute>,
     children: Element,
 ) -> Element {
-    let base = attributes!(strong { class: Styles::dx_alert_title,  });
+    let base = attributes!(strong {
+        class: Styles::dx_alert_title,
+    });
     let merged = merge_attributes(vec![base, attributes]);
-    rsx! { strong { ..merged, {children} } }
+    rsx! {
+        strong { ..merged,{children} }
+    }
 }
 
 #[component]
@@ -29,7 +38,11 @@ pub fn AlertDescription(
     #[props(extends=GlobalAttributes)] attributes: Vec<Attribute>,
     children: Element,
 ) -> Element {
-    let base = attributes!(div { class: Styles::dx_alert_description,  });
+    let base = attributes!(div {
+        class: Styles::dx_alert_description,
+    });
     let merged = merge_attributes(vec![base, attributes]);
-    rsx! { div { ..merged, {children} } }
+    rsx! {
+        div { ..merged,{children} }
+    }
 }
