@@ -1,17 +1,17 @@
 .dx-attachment-group {
   display: grid;
+  padding: 0;
   gap: 0.5rem;
   list-style: none;
-  padding: 0;
 }
 
 .dx-attachment {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  padding: 0.5rem;
   border: 1px solid var(--primary-color-6);
   border-radius: 0.5rem;
-  padding: 0.5rem;
+  gap: 0.5rem;
 }
 
 .dx-attachment-media {
