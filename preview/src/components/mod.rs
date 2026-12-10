@@ -238,5 +238,6 @@ examples!(
     resizable,
     questionnaire,
     drawer,
+    message_scroller,
     virtual_list[random_heights],
 );
