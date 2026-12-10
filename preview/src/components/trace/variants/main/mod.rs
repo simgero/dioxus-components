@@ -1,9 +1,16 @@
-use dioxus::prelude::*;
 use super::super::component::*;
+use dioxus::prelude::*;
 
 #[component]
 pub fn Demo() -> Element {
     rsx! {
-        Trace { aria_label: "Import progress", TraceItem { TraceDetails { TraceSummary { "Validate rows" } TraceContent { "18 records accepted" } } } }
+        Trace { aria_label: "Import progress",
+            TraceItem {
+                TraceDetails {
+                    TraceSummary { "Validate rows" }
+                    TraceContent { "18 records accepted" }
+                }
+            }
+        }
     }
 }
