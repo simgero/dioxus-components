@@ -53,6 +53,7 @@
     "preview/src/components/button_group",
     "preview/src/components/table",
     "preview/src/components/spinner",
-    "preview/src/components/field"
+    "preview/src/components/field",
+    "preview/src/components/input_group"
   ]
 }

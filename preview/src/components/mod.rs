@@ -220,5 +220,6 @@ examples!(
     table,
     spinner,
     field,
+    input_group,
     virtual_list[random_heights],
 );
