@@ -51,6 +51,7 @@
     "preview/src/components/kbd",
     "preview/src/components/empty",
     "preview/src/components/button_group",
-    "preview/src/components/table"
+    "preview/src/components/table",
+    "preview/src/components/spinner"
   ]
 }

@@ -218,5 +218,6 @@ examples!(
     empty,
     button_group,
     table,
+    spinner,
     virtual_list[random_heights],
 );
