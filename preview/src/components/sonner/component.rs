@@ -1,15 +1,2 @@
-use dioxus::prelude::*;
-use dioxus_primitives::{dioxus_attributes::attributes, merge_attributes};
-
-#[css_module("/src/components/sonner/style.css")]
-struct Styles;
-
-#[component]
-pub fn Root(
-    #[props(extends=GlobalAttributes)] attributes: Vec<Attribute>,
-    children: Element,
-) -> Element {
-    let base = attributes!(div { class: Styles::dx_root,  });
-    let merged = merge_attributes(vec![base, attributes]);
-    rsx! { div { ..merged, {children} } }
-}
+pub use super::super::toast::ToastProvider as Toaster;
+pub use dioxus_primitives::toast::{use_toast, ToastOptions};
