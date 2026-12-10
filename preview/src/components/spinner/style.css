@@ -7,10 +7,10 @@
 .dx-spinner::before {
   width: 1em;
   height: 1em;
-  border: 2px solid currentColor;
-  border-inline-end-color: transparent;
+  border: 2px solid currentcolor;
   border-radius: 50%;
   animation: dx-spinner-rotate 0.8s linear infinite;
+  border-inline-end-color: transparent;
   content: "";
 }
 
