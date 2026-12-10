@@ -1,0 +1,15 @@
+.dx-alert {
+  display: grid;
+  gap: 0.25rem;
+  padding: 1rem;
+  border: 1px solid var(--primary-color-6);
+  border-radius: 0.5rem;
+}
+
+.dx-alert-title {
+  font-weight: 600;
+}
+
+.dx-alert-description {
+  font-size: 0.875rem;
+}

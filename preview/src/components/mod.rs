@@ -213,5 +213,6 @@ examples!(
     toggle_group,
     toolbar,
     tooltip,
+    alert,
     virtual_list[random_heights],
 );
